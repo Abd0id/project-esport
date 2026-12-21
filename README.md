@@ -1,44 +1,36 @@
-# Brief project
+# ProGaming Arena — E-Sport Platform
 
-<p>transformation of a static web page into a set of interconnected pages for an e-sport platform, optimizing navigation and content organization.</p>
+A static multi-page website for a fictional e-sports platform, built as the first brief at YouCode: turning a single static page into a set of interconnected pages with shared navigation and organized content. The site content is in French.
 
-## Deliverables
+**Live demo:** https://abd0id.github.io/project-esport/
 
-### **5 distinct HTML pages** with their associated CSS:
+## Pages
 
-<a href="https://abd0id.github.io/project-esport/">lien de brief</a>
+| Page | Content |
+| --- | --- |
+| `index.html` | Home: hero section, previews of the tournaments / teams / news sections, calls to action |
+| `tournois.html` | Full list of tournaments with details |
+| `equipes.html` | Grid of teams with ranking information |
+| `actualites.html` | Full list of news articles |
+| `contact.html` | Contact form (static demo — no submission handling) and contact information |
 
-#### 1. index.html (Page d'accueil)
+All five pages share the same header navigation, footer, and the single stylesheet `style.css`. Deployment to GitHub Pages is automated by `.github/workflows/static.yml`.
 
-*   Header avec navigation
-*   Section Hero (bannière principale)
-*   Aperçu des 3 sections (Tournois, Équipes, Actualités) avec 1-2 éléments par section
-*   Appels à l'action vers les pages dédiées
-*   Footer
+## Tech
 
-#### 2. tournois.html (Page Tournois)
+- HTML5 (semantic structure, ARIA labels on sections and the form)
+- CSS3 (`style.css`, shared across all pages)
+- No JavaScript, no build step
 
-*   Header avec navigation
-*   Liste complète des tournois
-*   Informations détaillées sur chaque tournoi
-*   Footer
+## How to run
 
-#### 3. equipes.html (Page Équipes)
+Open `index.html` in a browser, or serve the folder:
 
-*   Header avec navigation
-*   Grille de toutes les équipes
-*   Informations sur le classement
-*   Footer
+```bash
+python3 -m http.server
+# then visit http://localhost:8000
+```
 
-#### 4. actualites.html (Page Actualités)
+## Author
 
-*   Header avec navigation
-*   Liste complète des articles de news
-*   Footer
-
-#### 5. contact.html (Page Contact - BONUS)
-
-*   Header avec navigation
-*   Formulaire de contact (structure HTML uniquement, pas de traitement)
-*   Informations de contact
-*   Footer
+Abdellah Idfath — [github.com/Abd0id](https://github.com/Abd0id)
